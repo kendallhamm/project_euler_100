@@ -18,13 +18,14 @@
 # prime_list_seive -> makes a list of primes less than a value using seive. Best for returning primes up to n.
 # prime_list_trial -> makes list of primes using is_prime (trial division) technique. 
 # proper_divisor -> gets proper divisors of a number.
+# spiral -> build a spiral out of numbers. Function not repeated here but found in 00058.py.
 # rotate -> Convert to deque of characters (double ended queue)
 # rotate_w_deque -> Make a list of lists that consists of all possible ways to rotate through a value.
 # triangle_problems -> max total from top to bottom in a triangle of numbers. used in 18. 
 
 
 ####################################
-def build_base_y(n, y):
+def build_base_y(n: int, y:int)->int:
     
     # Set the base (y) you want the number system to be in. For problem 36 this is 2.
     # Divide the decimal (base 10) number by y repeatedly and record the remainders from bottom to top. 
